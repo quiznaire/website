@@ -1,12 +1,51 @@
 import Link from "next/link";
 
-const loop = [
-  ["Discover", "See a relevant daily challenge, league or invitation waiting for you."],
-  ["Compete", "Take a well-designed quiz with clear rules and fair timing."],
-  ["Understand", "Get correct answers, explanations and topic-level feedback."],
-  ["Progress", "Watch your rating, confidence and profile update — with a plain-language explanation."],
-  ["Return", "Get a relevant next challenge, league update or a friend’s invitation."],
-  ["Share", "Share a result or achievement without exposing private data."],
+const benefits = [
+  ["Compete for free", "Daily practice, weekly leagues and public challenges cost nothing to join. Free access is always enough to play the full loop.", "★"],
+  ["Learn from every answer", "Every question comes with a clear explanation and topic-level feedback, so each round teaches you something.", "✦"],
+  ["Build a Knowledge Profile", "Repeated performance becomes a record of what you actually know — ratings, confidence and history that go beyond a CV claim.", "◎"],
+  ["Win sponsor-funded rewards", "Brands fund challenges and prizes, so you can be rewarded for knowledge without paying an entry fee.", "❖"],
+  ["Unlock free courses", "Partner institutes offer courses free of charge to bright students. Perform well and the doors open.", "➶"],
+  ["Get discovered — on your terms", "Employers can find strong performers, but only the details you choose to share, and you can change your mind any time.", "☉"],
+];
+
+const flow = [
+  ["Compete", "Play daily challenges and leagues in any subject, free."],
+  ["Earn standing", "Your results build a transparent, explained Knowledge Profile."],
+  ["Unlock", "Strong performance can unlock free courses and sponsor-funded rewards."],
+  ["Get discovered", "Opt in and let employers and institutes find your talent."],
+];
+
+const bizReasons = [
+  {
+    tag: "Advertise",
+    title: "Put your brand in front of an audience that’s paying attention.",
+    text: "Sponsor a challenge and meet motivated learners while they’re engaged — not scrolling past a banner.",
+    points: [
+      "Branded challenges and leagues around the subjects your audience cares about",
+      "A defined, relevant audience instead of anonymous impressions",
+      "Transparent engagement reporting: reach, registrations, starts and completions",
+      "Reward coordination handled for you",
+    ],
+  },
+  {
+    tag: "Recruit",
+    title: "Find talent by what people can actually do.",
+    text: "Run a skill challenge and meet candidates who’ve demonstrated real subject knowledge, with their consent.",
+    points: [
+      "Structured challenges built around the skills you’re hiring for",
+      "Integrity levels clearly labelled, so you know how a result was earned",
+      "A consent-based shortlist: candidates choose to be seen",
+      "Results with context and limits, not just a leaderboard export",
+    ],
+  },
+];
+
+const instPoints = [
+  ["Free courses for bright students", "Offer your courses at no cost to students who’ve proved their ability in a relevant subject."],
+  ["Find high-potential applicants", "Reach prospective students by demonstrated performance, not just by marks."],
+  ["Run branded academic competitions", "Host inter-college and department leagues under your own name, with results and event reports."],
+  ["Build your reputation", "Be known as the institute that backs talent, in front of an engaged community."],
 ];
 
 const tiers = [
@@ -14,21 +53,6 @@ const tiers = [
   ["Tier 1", "Ranked", "Randomised questions, question pools, session checks and abuse review.", "Ranked performance under stated remote conditions."],
   ["Tier 2", "Identity-checked", "Identity assurance suited to age and use case, with stronger session controls.", "An identity-associated assessment result."],
   ["Tier 3", "Proctored", "Defined proctoring, audit trail, incident handling and human review.", "A verified result under the stated assessment protocol."],
-];
-
-const audiences = [
-  ["Learners", "Compete, improve and show your subject strengths.", "Free challenges, fair leagues, progress and shareable achievements."],
-  ["Campus communities", "Run inter-college or department competitions.", "Competition operations, leaderboards and event reports."],
-  ["Education & youth brands", "Reach a relevant audience through participation.", "Sponsored challenges with transparent engagement reporting."],
-  ["Employers", "Assess a defined skill set and engage candidates.", "Structured challenges and a consent-based shortlist workflow."],
-  ["Institutions", "Engage and recognise students through performance.", "Branded academic competitions and scholarship challenge support."],
-];
-
-const path = [
-  ["Now", "Compete", "A competitive quiz experience people come back to. The app launches with free challenges and daily practice."],
-  ["Next", "Build reputation", "Knowledge Profiles with calibrated ratings, confidence and competition history."],
-  ["Then", "Sponsored challenges", "Brands and institutions run branded challenges with measurable outcomes."],
-  ["Later", "Opportunity", "Verified assessments and opt-in discovery, only with your permission."],
 ];
 
 const principles = [
@@ -41,34 +65,63 @@ const principles = [
 ];
 
 const faqs = [
-  ["Which subjects does Quiznaire cover?", "Everything from sciences, mathematics and technology to law, business, languages, arts, sport and competitive exams — and we keep going. Browse the subject explorer above to see the breadth."],
-  ["Where do I play Quiznaire?", "Quiznaire is an app for every platform — iPhone and iPad, Android phones and tablets, and Windows, Mac and Linux desktops — built mobile-first for fast, low-bandwidth play. It’s preparing for launch, and we’ll share download details here."],
-  ["Is a Quiznaire result a certificate?", "No. A practice result is not a credential. Ranked, identity-checked and proctored results are labelled separately, and we only describe a result as verified when the verification method is disclosed."],
-  ["Are there prizes?", "Free challenges have no entry fee. For any competitive quiz with rewards, review the specific rules, eligibility, entry details and prize structure before joining."],
+  ["What does it cost to play?", "Nothing to compete. Daily practice, leagues and public challenges are free to join. Optional paid features, if offered, never buy a better score, ranking or recruiter visibility."],
+  ["How are rewards funded?", "By sponsors. Businesses and institutes fund challenges, prizes and free courses in return for reaching an engaged audience and discovering talent. Always read a challenge’s rules, eligibility and reward details before joining."],
+  ["Are the free courses really free?", "Yes. Partner institutes offer courses at no cost to students who perform well in a relevant subject. Each offer lists its eligibility and requirements clearly."],
   ["Will employers see my results?", "Only if you choose. Recruiter visibility is opt-in, granular and revocable, and your private account and identity data stay separate from your public profile."],
-  ["Can my organisation run a challenge?", "That’s what Quiznaire is growing towards: campus competitions, sponsored challenges and consent-based assessments. Get in touch through Powerpage Education to talk about a pilot."],
+  ["Can a result get me a job or a place?", "A strong profile can help you get noticed, but it is not a guarantee, and a quiz rating never makes a hiring decision on its own. People decide, and they see your result with its context."],
+  ["Is a Quiznaire result a certificate?", "No. A practice result is not a credential. Ranked, identity-checked and proctored results are labelled separately, and we only describe a result as verified when the verification method is disclosed."],
+  ["How can my business or institute get involved?", "Get in touch through Powerpage Education to talk about a sponsored challenge, a talent search or a free-course partnership. We start with a defined pilot so you can see the results."],
+  ["Which subjects does Quiznaire cover?", "Everything from sciences, mathematics and technology to law, business, languages, arts, sport and competitive exams — and we keep going. Spin the globe above to explore."],
+  ["Where do I play Quiznaire?", "Quiznaire is an app for every platform — iPhone and iPad, Android phones and tablets, and Windows, Mac and Linux desktops — built mobile-first for fast, low-bandwidth play. It’s preparing for launch, and we’ll share download details here."],
   ["Who runs Quiznaire?", "Quiznaire is a brand of Powerpage Education Private Limited. Our Terms & Conditions and Privacy Policy explain the platform and your rights."],
 ];
 
 export default function ProductStory() {
   return (
     <>
+      <section className="benefits" id="benefits">
+        <div className="shell">
+          <div className="sectionIntro">
+            <div>
+              <div className="sectionTag">For learners</div>
+              <h2>
+                Compete free. <span>Get rewarded for what you know.</span>
+              </h2>
+            </div>
+            <p>
+              Quiznaire turns knowing things into real opportunities — and it
+              costs you nothing to start.
+            </p>
+          </div>
+          <div className="benefitGrid">
+            {benefits.map(([title, text, icon]) => (
+              <article key={title}>
+                <span className="benefitIcon" aria-hidden="true">{icon}</span>
+                <h3>{title}</h3>
+                <p>{text}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="loopSection" id="how">
         <div className="shell">
           <div className="sectionIntro">
             <div>
               <div className="sectionTag">How it works</div>
               <h2>
-                Compete. Understand. <span>Build your record.</span>
+                From the first answer <span>to real opportunity.</span>
               </h2>
             </div>
             <p>
-              Every round follows the same simple loop, and every loop adds to
-              a record of what you actually know.
+              Sponsors and institutes fund the rewards. You bring the
+              knowledge. Everyone gets something worth having.
             </p>
           </div>
-          <ol className="loopGrid">
-            {loop.map(([title, text], i) => (
+          <ol className="loopGrid four">
+            {flow.map(([title, text], i) => (
               <li key={title}>
                 <span className="loopNum">{String(i + 1).padStart(2, "0")}</span>
                 <h3>{title}</h3>
@@ -134,6 +187,83 @@ export default function ProductStory() {
         </div>
       </section>
 
+      <section className="biz" id="businesses">
+        <div className="shell">
+          <div className="sectionIntro">
+            <div>
+              <div className="sectionTag darkTag">For businesses</div>
+              <h2>
+                Sponsor knowledge. <span>Win attention and talent.</span>
+              </h2>
+            </div>
+            <p>
+              Businesses sponsor Quiznaire for two reasons — to be seen by an
+              engaged audience, and to find and recruit the people who can do
+              the work.
+            </p>
+          </div>
+          <div className="bizGrid">
+            {bizReasons.map((r) => (
+              <article key={r.tag}>
+                <span className="bizTag">{r.tag}</span>
+                <h3>{r.title}</h3>
+                <p>{r.text}</p>
+                <ul className="tickList">
+                  {r.points.map((p) => (
+                    <li key={p}>{p}</li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </div>
+          <div className="bizCta">
+            <div>
+              <strong>Start with a pilot.</strong>
+              <span>A fixed-scope sponsored challenge or talent search, with a clear report at the end.</span>
+            </div>
+            <a className="btn btnPrimary" href="https://powerpageedu.com">
+              Become a sponsor <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section className="inst" id="institutes">
+        <div className="shell instLayout">
+          <div>
+            <div className="sectionTag">For institutes</div>
+            <h2>
+              Open your classrooms <span>to bright students.</span>
+            </h2>
+            <p className="instLead">
+              Educational institutes provide their courses free to students
+              who’ve proved their ability on Quiznaire — so talent gets
+              access, and institutes meet it first.
+            </p>
+            <div className="instList">
+              {instPoints.map(([t, d]) => (
+                <div key={t}>
+                  <h3>{t}</h3>
+                  <p>{d}</p>
+                </div>
+              ))}
+            </div>
+            <a className="btn btnPrimary" href="https://powerpageedu.com">
+              Partner with us <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <div className="unlockCard" aria-hidden="true">
+            <small>Course unlocked</small>
+            <strong>Free course access</strong>
+            <p>Awarded for top performance in a relevant subject league.</p>
+            <div className="unlockRow"><span>Partner institute</span><b>Course offer</b></div>
+            <div className="unlockRow"><span>Your result</span><b>Top performer</b></div>
+            <div className="unlockRow"><span>Cost to you</span><b className="free">Free</b></div>
+            <div className="unlockBtn">Claim your place →</div>
+          </div>
+        </div>
+      </section>
+
       <section className="fair" id="fair-play">
         <div className="shell">
           <div className="sectionIntro">
@@ -165,63 +295,6 @@ export default function ProductStory() {
         </div>
       </section>
 
-      <section className="audiences" id="partners">
-        <div className="shell">
-          <div className="sectionIntro">
-            <div>
-              <div className="sectionTag">Who it’s for</div>
-              <h2>
-                One platform, <span>five ways in.</span>
-              </h2>
-            </div>
-            <p>
-              Quiznaire starts with people who want to compete and grow, then
-              opens up to the organisations that want to engage them.
-            </p>
-          </div>
-          <div className="audienceGrid">
-            {audiences.map(([name, job, value]) => (
-              <article key={name}>
-                <h3>{name}</h3>
-                <p className="audienceJob">{job}</p>
-                <p>{value}</p>
-              </article>
-            ))}
-            <a className="audienceCta" href="https://powerpageedu.com">
-              <strong>Run a challenge with us</strong>
-              <span>Talk to Powerpage Education about a pilot <b aria-hidden="true">→</b></span>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section className="roadmap" id="roadmap">
-        <div className="shell">
-          <div className="sectionIntro">
-            <div>
-              <div className="sectionTag darkTag">The path</div>
-              <h2>
-                Earn trust first. <span>Then expand.</span>
-              </h2>
-            </div>
-            <p>
-              We grow in sequence, and only move on once each step has proved
-              itself. Sponsorship and opportunity come after the competition
-              and the rating are trusted.
-            </p>
-          </div>
-          <ol className="pathGrid">
-            {path.map(([when, title, text]) => (
-              <li key={title}>
-                <span className="pathWhen">{when}</span>
-                <h3>{title}</h3>
-                <p>{text}</p>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </section>
-
       <section className="principles" id="trust">
         <div className="shell">
           <div className="sectionIntro">
@@ -244,46 +317,10 @@ export default function ProductStory() {
         </div>
       </section>
 
-      <section className="about" id="about">
-        <div className="shell aboutLayout">
-          <div className="aboutHeading">
-            <div className="sectionTag">The platform</div>
-            <h2>
-              Where knowledge <span>gets rewarded.</span>
-            </h2>
-            <p>
-              Quiznaire is a competitive knowledge platform by Powerpage
-              Education Private Limited. We’re building a trusted layer that
-              connects demonstrated knowledge with learning, recognition and
-              opportunity.
-            </p>
-            <a className="textLink" href="https://powerpageedu.com">
-              About Powerpage Education ↗
-            </a>
-          </div>
-          <div className="launchStatus single">
-            <div>
-              <span className="statusIndicator pending" aria-hidden="true" />
-              <div>
-                <strong>Quiznaire app</strong>
-                <span>Preparing for launch · iOS, Android & desktop</span>
-              </div>
-            </div>
-            <div>
-              <span className="statusIndicator pending" aria-hidden="true" />
-              <div>
-                <strong>Ranked leagues & Knowledge Profiles</strong>
-                <span>In development</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <section className="faq" id="questions">
         <div className="shell faqLayout">
           <div className="faqIntro">
-            <div className="sectionTag">Before you play</div>
+            <div className="sectionTag">Questions</div>
             <h2>
               Useful <span>answers.</span>
             </h2>

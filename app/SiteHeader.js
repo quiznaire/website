@@ -52,20 +52,17 @@ export default function SiteHeader() {
           <span />
         </button>
         <div className={`links ${menu ? "open" : ""}`} id="primary-links">
+          <a href="#benefits" onClick={() => setMenu(false)}>
+            Benefits
+          </a>
           <a href="#all-subjects" onClick={() => setMenu(false)}>
             Subjects
           </a>
-          <a href="#how" onClick={() => setMenu(false)}>
-            How it works
+          <a href="#businesses" onClick={() => setMenu(false)}>
+            Businesses
           </a>
-          <a href="#profile" onClick={() => setMenu(false)}>
-            Profile
-          </a>
-          <a href="#fair-play" onClick={() => setMenu(false)}>
-            Fair play
-          </a>
-          <a href="#partners" onClick={() => setMenu(false)}>
-            Partners
+          <a href="#institutes" onClick={() => setMenu(false)}>
+            Institutes
           </a>
           <a
             className="navPlay"

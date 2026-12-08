@@ -24,31 +24,31 @@ export default function Hero() {
             <span>you know.</span>
           </h1>
           <p className="heroLead">
-            The Quiznaire app — on iPhone, Android and desktop — is a competitive knowledge platform for every subject —
-            from science and technology to law, languages and sport. Compete
-            fairly, understand every answer, and build a profile of what you
+            Quiznaire is a competitive knowledge platform for every subject.
+            Compete free, win sponsor-funded rewards, unlock free courses from
+            partner institutes, and be discovered by employers for what you
             really know.
           </p>
           <div className="actions">
             <a className="btn btnPrimary" href="#get-app">
               Get the app <span aria-hidden="true">→</span>
             </a>
-            <a className="btn btnGhost" href="#all-subjects">
-              Explore subjects
+            <a className="btn btnGhost" href="#benefits">
+              See the benefits
             </a>
           </div>
           <dl className="heroStats">
             <div>
-              <dt>Subjects</dt>
-              <dd>Every one</dd>
+              <dt>To compete</dt>
+              <dd>Free</dd>
             </div>
             <div>
-              <dt>Every answer</dt>
-              <dd>Explained</dd>
+              <dt>Rewards</dt>
+              <dd>Sponsored</dd>
             </div>
             <div>
-              <dt>Play on</dt>
-              <dd>Any device</dd>
+              <dt>Talent</dt>
+              <dd>Discovered</dd>
             </div>
           </dl>
         </div>

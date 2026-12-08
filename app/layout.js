@@ -4,7 +4,7 @@ export const metadata = {
   metadataBase: new URL("https://quiznaire.in"),
   title: "Quiznaire — Where Knowledge Gets Rewarded",
   description:
-    "Prove what you know — in any subject. The Quiznaire app for iOS, Android and desktop is a competitive knowledge platform covering science, technology, law, languages, sport, exams and more, with explained answers and a profile of demonstrated knowledge.",
+    "Prove what you know — in any subject. Compete free on Quiznaire, win sponsor-funded rewards, unlock free courses from partner institutes and get discovered by employers. For iOS, Android and desktop.",
   creator: "Powerpage Education Private Limited",
   publisher: "Powerpage Education Private Limited",
   alternates: {
@@ -13,7 +13,7 @@ export const metadata = {
   openGraph: {
     title: "Quiznaire — Where Knowledge Gets Rewarded",
     description:
-      "Prove what you know — in any subject. The Quiznaire app for iOS, Android and desktop is a competitive knowledge platform covering science, technology, law, languages, sport, exams and more, with explained answers and a profile of demonstrated knowledge.",
+      "Prove what you know — in any subject. Compete free on Quiznaire, win sponsor-funded rewards, unlock free courses from partner institutes and get discovered by employers. For iOS, Android and desktop.",
     url: "https://quiznaire.in",
     siteName: "Quiznaire",
     images: ["/logo.png"],
