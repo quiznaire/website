@@ -2,18 +2,18 @@ import "./globals.css";
 
 export const metadata = {
   metadataBase: new URL("https://quiznaire.in"),
-  title: "Quiznaire — Empowering Talent & Rewarding Knowledge",
+  title: "Quiznaire — Where Knowledge Gets Rewarded",
   description:
-    "Try a free four-question practice round in physics, biology, history and general knowledge. Quiznaire’s subject-based quiz app is preparing for launch.",
+    "Prove what you know — in any subject. The Quiznaire app for iOS, Android and desktop is a competitive knowledge platform covering science, technology, law, languages, sport, exams and more, with explained answers and a profile of demonstrated knowledge.",
   creator: "Powerpage Education Private Limited",
   publisher: "Powerpage Education Private Limited",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Quiznaire — Empowering Talent & Rewarding Knowledge",
+    title: "Quiznaire — Where Knowledge Gets Rewarded",
     description:
-      "Try a free four-question practice round in physics, biology, history and general knowledge. Quiznaire’s subject-based quiz app is preparing for launch.",
+      "Prove what you know — in any subject. The Quiznaire app for iOS, Android and desktop is a competitive knowledge platform covering science, technology, law, languages, sport, exams and more, with explained answers and a profile of demonstrated knowledge.",
     url: "https://quiznaire.in",
     siteName: "Quiznaire",
     images: ["/logo.png"],

@@ -16,7 +16,7 @@ export default function Home() {
         <div className="shell">
           <div className="footerTop">
             <Brand href="#top" />
-            <p>Empowering talent. Rewarding knowledge.</p>
+            <p>Where knowledge gets rewarded.</p>
             <a className="textLink" href="#top">
               Back to top ↑
             </a>

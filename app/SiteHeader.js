@@ -52,21 +52,27 @@ export default function SiteHeader() {
           <span />
         </button>
         <div className={`links ${menu ? "open" : ""}`} id="primary-links">
-          <a href="#subjects" onClick={() => setMenu(false)}>
-            The subjects
+          <a href="#all-subjects" onClick={() => setMenu(false)}>
+            Subjects
           </a>
-          <a href="#about" onClick={() => setMenu(false)}>
-            About Quiznaire
+          <a href="#how" onClick={() => setMenu(false)}>
+            How it works
           </a>
-          <a href="#questions" onClick={() => setMenu(false)}>
-            Questions
+          <a href="#profile" onClick={() => setMenu(false)}>
+            Profile
+          </a>
+          <a href="#fair-play" onClick={() => setMenu(false)}>
+            Fair play
+          </a>
+          <a href="#partners" onClick={() => setMenu(false)}>
+            Partners
           </a>
           <a
             className="navPlay"
-            href="#try-quiz"
+            href="#get-app"
             onClick={() => setMenu(false)}
           >
-            Play free <span aria-hidden="true">→</span>
+            Get the app <span aria-hidden="true">→</span>
           </a>
         </div>
       </nav>
