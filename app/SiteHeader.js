@@ -35,7 +35,7 @@ export default function SiteHeader() {
     <header className="siteHeader">
       <nav
         ref={navigation}
-        className="nav shell"
+        className="nav"
         aria-label="Primary navigation"
       >
         <Brand href="#top" />
@@ -66,7 +66,7 @@ export default function SiteHeader() {
             href="#try-quiz"
             onClick={() => setMenu(false)}
           >
-            Play a practice round <span aria-hidden="true">↗</span>
+            Play free <span aria-hidden="true">→</span>
           </a>
         </div>
       </nav>

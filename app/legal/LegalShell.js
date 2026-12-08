@@ -4,7 +4,7 @@ import Brand from "../Brand";
 export default function LegalShell({ eyebrow, title, intro, lastUpdated = "23 July 2026", children }) {
   return (
     <main className="legalPage" id="main-content">
-      <nav className="nav shell legalNav" aria-label="Legal page navigation">
+      <nav className="nav legalNav" aria-label="Legal page navigation">
         <Brand />
         <div className="navActions"><Link className="legalBack" href="/">← Back to home</Link></div>
       </nav>

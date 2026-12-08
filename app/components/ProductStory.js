@@ -25,11 +25,9 @@ export default function ProductStory() {
       <section className="how" id="how">
         <div className="shell learningLayout">
           <div className="learningCopy">
-            <div className="sectionTag">02 / Make each question count</div>
+            <div className="sectionTag">How it works</div>
             <h2>
-              The answer is
-              <br />
-              <span>just the start.</span>
+              The answer is <span>just the start.</span>
             </h2>
             <ol className="steps">
               <li>
@@ -43,122 +41,123 @@ export default function ProductStory() {
                 <span>02</span>
                 <div>
                   <h3>Understand the why</h3>
-                  <p>
-                    Read the explanation before moving to the next question.
-                  </p>
+                  <p>Read the explanation before moving to the next question.</p>
                 </div>
               </li>
               <li>
                 <span>03</span>
                 <div>
                   <h3>Review your round</h3>
-                  <p>
-                    Check your score and revisit every answer. Then play again.
-                  </p>
+                  <p>Check your score and revisit every answer. Then play again.</p>
                 </div>
               </li>
             </ol>
           </div>
           <article className="explanationSample">
             <div className="sampleMeta">
-              <span>EXAMPLE / PHYSICS</span>
-              <span>EXPLAINED</span>
+              <span>Example · Physics</span>
+              <span className="chip">Explained</span>
             </div>
-            <span className="explanationMark" aria-hidden="true">
-              ↳
-            </span>
             <h3>
-              Constant speed.
-              <br />
-              <span>Changing direction.</span>
+              Constant speed. <span>Changing direction.</span>
             </h3>
             <p>
               In uniform circular motion, speed stays constant. Velocity changes
               because it includes direction.
             </p>
             <div className="sampleTakeaway">
-              <span>THE TAKEAWAY</span>
+              <span>The takeaway</span>
               <strong>Speed and velocity are different.</strong>
             </div>
-            <a className="textLink" href="#try-quiz">
-              Try it in the practice round <span aria-hidden="true">↗</span>
+            <a className="btn btnLight" href="#try-quiz">
+              Try it in the practice round <span aria-hidden="true">→</span>
             </a>
           </article>
         </div>
       </section>
-      <section className="about shell" id="about">
-        <div className="aboutHeading">
-          <div className="sectionTag">
-            03 / The platform behind the practice
+      <section className="about" id="about">
+        <div className="shell aboutLayout">
+          <div className="aboutHeading">
+            <div className="sectionTag">The platform</div>
+            <h2>
+              A place for <span>what you know.</span>
+            </h2>
+            <p>
+              Quiznaire is a subject-based quiz platform by Powerpage Education
+              Private Limited. We’re building a place to test your understanding
+              and compete in the subjects you care about.
+            </p>
+            <a className="textLink" href="https://powerpageedu.com">
+              About Powerpage Education <span aria-hidden="true">↗</span>
+            </a>
           </div>
-          <h2>
-            A place for
-            <br />
-            <span>what you know.</span>
-          </h2>
-        </div>
-        <div className="aboutCopy">
-          <p>
-            Quiznaire is a subject-based quiz platform by Powerpage Education
-            Private Limited. We’re building a place to test your understanding
-            and compete in the subjects you care about.
-          </p>
-          <div className="launchStatus">
-            <div>
-              <span className="statusIndicator" aria-hidden="true" />
+          <div className="aboutCards">
+            <div className="pillar">
+              <span className="pillarIcon" aria-hidden="true">✦</span>
+              <h3>Empowering talent</h3>
+              <p>Build real understanding across the subjects you care about.</p>
+            </div>
+            <div className="pillar">
+              <span className="pillarIcon" aria-hidden="true">★</span>
+              <h3>Rewarding knowledge</h3>
+              <p>Compete in quizzes where what you know is what counts.</p>
+            </div>
+            <div className="launchStatus">
               <div>
-                <strong>Website practice</strong>
-                <span>Available now · Free to play</span>
+                <span className="statusIndicator" aria-hidden="true" />
+                <div>
+                  <strong>Website practice</strong>
+                  <span>Available now · Free to play</span>
+                </div>
+              </div>
+              <div>
+                <span className="statusIndicator pending" aria-hidden="true" />
+                <div>
+                  <strong>Quiznaire app</strong>
+                  <span>Preparing for launch</span>
+                </div>
               </div>
             </div>
-            <div>
-              <span className="statusIndicator pending" aria-hidden="true" />
-              <div>
-                <strong>Quiznaire app</strong>
-                <span>Preparing for launch</span>
-              </div>
-            </div>
           </div>
-          <a className="textLink" href="https://powerpageedu.com">
-            About Powerpage Education <span aria-hidden="true">↗</span>
-          </a>
         </div>
       </section>
-      <section className="faq shell" id="questions">
-        <div className="faqIntro">
-          <div className="sectionTag">04 / Before you play</div>
-          <h2>
-            Useful
-            <br />
-            <span>answers.</span>
-          </h2>
-          <p>No surprises. Here’s what to expect.</p>
-        </div>
-        <div className="faqList">
-          {faqs.map(([question, answer]) => (
-            <details key={question}>
-              <summary>
-                {question}
-                <span aria-hidden="true">+</span>
-              </summary>
-              <p>{answer}</p>
-            </details>
-          ))}
-          <div className="faqLegal">
-            <Link href="/terms">Terms &amp; Conditions ↗</Link>
-            <Link href="/privacy">Privacy Policy ↗</Link>
+      <section className="faq" id="questions">
+        <div className="shell faqLayout">
+          <div className="faqIntro">
+            <div className="sectionTag">Before you play</div>
+            <h2>
+              Useful <span>answers.</span>
+            </h2>
+            <p>No surprises. Here’s what to expect.</p>
+          </div>
+          <div className="faqList">
+            {faqs.map(([question, answer]) => (
+              <details key={question}>
+                <summary>
+                  {question}
+                  <span aria-hidden="true">+</span>
+                </summary>
+                <p>{answer}</p>
+              </details>
+            ))}
+            <div className="faqLegal">
+              <Link href="/terms">Terms &amp; Conditions ↗</Link>
+              <Link href="/privacy">Privacy Policy ↗</Link>
+            </div>
           </div>
         </div>
       </section>
       <section className="closing">
-        <div className="shell closingLayout">
-          <div>
-            <span className="sectionTag">Four questions. Start with one.</span>
-            <h2>Your turn.</h2>
+        <div className="shell">
+          <div className="closingCard">
+            <div>
+              <h2>Your turn.</h2>
+              <p>Four questions. Start with one.</p>
+            </div>
+            <a className="btn btnPrimary" href="#try-quiz">
+              Play the free practice round <span aria-hidden="true">→</span>
+            </a>
           </div>
-          <a className="pill" href="#try-quiz">
-            Play the free practice round <span aria-hidden="true">↗</span>
-          </a>
         </div>
       </section>
     </>
