@@ -1,4 +1,5 @@
 import Link from "next/link";
+import AppScreens from "./AppScreens";
 
 const benefits = [
   ["Compete for free", "Daily practice, weekly leagues and public challenges cost nothing to join. Free access is always enough to play the full loop.", "★"],
@@ -393,11 +394,11 @@ export default function ProductStory() {
                 </div>
               </div>
             </div>
-            <div className="miniPhone one"><b>Daily challenge</b><i /><i /><i /></div>
-            <div className="miniPhone three"><b>My profile</b><em /><em /><em /></div>
           </div>
         </div>
       </section>
+
+      <AppScreens />
 
       <section className="closing">
         <div className="shell">

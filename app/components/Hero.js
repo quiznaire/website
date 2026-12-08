@@ -64,17 +64,23 @@ export default function Hero() {
                 <b>Question 3 / 10</b>
               </div>
               <div className="appProgress"><i /></div>
-              <small className="appSubject">Physics · Motion &amp; energy</small>
+              <div className="appMeta">
+                <small className="appSubject">Physics · Motion &amp; energy</small>
+                <span className="appStreak">🔥 5-day streak</span>
+                <span className="appTimer">⏱ 0:24</span>
+              </div>
               <h3 className="appQuestion">Which quantity stays constant in uniform circular motion?</h3>
               <div className="appAnswers">
                 <div><i>A</i><span>Speed</span><b className="tick">✓</b></div>
                 <div><i>B</i><span>Velocity</span></div>
                 <div><i>C</i><span>Direction</span></div>
+                <div><i>D</i><span>Acceleration</span></div>
               </div>
               <div className="appExplain">
                 <strong>Correct.</strong>
                 <span>Speed stays constant. Velocity changes because direction keeps changing.</span>
               </div>
+              <div className="appLife"><span>50:50 <b>1</b></span><span>Skip <b>2</b></span><span>+20 pts</span></div>
               <div className="appNext">Next question →</div>
             </div>
           </div>
