@@ -3,7 +3,7 @@ import Image from "next/image";
 const rowA = ["Physics","Constitutional Law","Data Structures","Ancient History","Cinema","Organic Chemistry","Economics","Cricket","Astronomy","Philosophy","Machine Learning","Music Theory","Indian Polity","Genetics"];
 const rowB = ["UPSC","Calculus","Marketing","Spanish","Anatomy","Chess","Architecture","Current Affairs","Geography","Robotics","Poetry","Accounting","JEE","Mythology"];
 
-export default function Hero({ subject, round }) {
+export default function Hero() {
   return (
     <section className="hero" id="top">
       <div className="heroBg" aria-hidden="true">

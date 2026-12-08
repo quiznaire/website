@@ -1,7 +1,8 @@
 import Link from "next/link";
 import Brand from "./Brand";
 import SiteHeader from "./SiteHeader";
-import PracticeExperience from "./components/PracticeExperience";
+import Hero from "./components/Hero";
+import SubjectUniverse from "./components/SubjectUniverse";
 import ProductStory from "./components/ProductStory";
 
 export default function Home() {
@@ -9,7 +10,8 @@ export default function Home() {
     <>
       <SiteHeader />
       <main className="homePage" id="main-content" tabIndex={-1}>
-        <PracticeExperience />
+        <Hero />
+        <SubjectUniverse />
         <ProductStory />
       </main>
       <footer className="footer">

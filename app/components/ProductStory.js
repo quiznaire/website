@@ -42,10 +42,9 @@ const principles = [
 
 const faqs = [
   ["Which subjects does Quiznaire cover?", "Everything from sciences, mathematics and technology to law, business, languages, arts, sport and competitive exams — and we keep going. Browse the subject explorer above to see the breadth."],
-  ["Do I need an account for the quick round?", "No. The round on this page needs no sign-up, and every answer comes with an explanation. The app is where leagues, ranked challenges and your Knowledge Profile live."],
-  ["Where do I play Quiznaire?", "Quiznaire is an app for every platform — iPhone and iPad, Android phones and tablets, and Windows, Mac and Linux desktops — built mobile-first for fast, low-bandwidth play. It’s preparing for launch, and we’ll share download details here. The quick round on this page gives you a taste of how it plays."],
+  ["Where do I play Quiznaire?", "Quiznaire is an app for every platform — iPhone and iPad, Android phones and tablets, and Windows, Mac and Linux desktops — built mobile-first for fast, low-bandwidth play. It’s preparing for launch, and we’ll share download details here."],
   ["Is a Quiznaire result a certificate?", "No. A practice result is not a credential. Ranked, identity-checked and proctored results are labelled separately, and we only describe a result as verified when the verification method is disclosed."],
-  ["Does the practice quiz have prizes?", "No. This round has no entry fee or prizes. For competitive quizzes, review the specific rules, eligibility, entry details and prize structure before joining."],
+  ["Are there prizes?", "Free challenges have no entry fee. For any competitive quiz with rewards, review the specific rules, eligibility, entry details and prize structure before joining."],
   ["Will employers see my results?", "Only if you choose. Recruiter visibility is opt-in, granular and revocable, and your private account and identity data stay separate from your public profile."],
   ["Can my organisation run a challenge?", "That’s what Quiznaire is growing towards: campus competitions, sponsored challenges and consent-based assessments. Get in touch through Powerpage Education to talk about a pilot."],
   ["Who runs Quiznaire?", "Quiznaire is a brand of Powerpage Education Private Limited. Our Terms & Conditions and Privacy Policy explain the platform and your rights."],
@@ -264,13 +263,6 @@ export default function ProductStory() {
           </div>
           <div className="launchStatus single">
             <div>
-              <span className="statusIndicator" aria-hidden="true" />
-              <div>
-                <strong>Website quick round</strong>
-                <span>Available now · A taste of the app</span>
-              </div>
-            </div>
-            <div>
               <span className="statusIndicator pending" aria-hidden="true" />
               <div>
                 <strong>Quiznaire app</strong>
@@ -339,9 +331,6 @@ export default function ProductStory() {
                   <strong>{name}</strong>
                 </span>
               ))}
-              <a className="btn btnGhost" href="#try-quiz">
-                Launching soon · Try a quick round ↑
-              </a>
             </div>
           </div>
           <div className="appShots" aria-hidden="true">
