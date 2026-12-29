@@ -49,6 +49,15 @@ const instPoints = [
   ["Build your reputation", "Be known as the institute that backs talent, in front of an engaged community."],
 ];
 
+const coachPoints = [
+  ["Reach meritorious students", "Meet students who’ve shown real subject ability, not just claimed it. Only those who choose to be seen appear.", "★"],
+  ["Teach to their strengths and gaps", "When students share their results, topic-level feedback shows where to push further and where to revise.", "✦"],
+  ["Build stronger batches", "Motivated, able learners raise the pace of a class, so your teachers can go deeper.", "➶"],
+  ["Offer merit scholarships", "Award free or discounted seats to top performers, on criteria you publish.", "❖"],
+  ["Run your own talent contests", "Host subject leagues and scholarship challenges under your organisation’s name.", "◎"],
+  ["Grow on real results", "Better-matched students mean better outcomes, and a reputation that helps your next admissions.", "☉"],
+];
+
 const tiers = [
   ["Tier 0", "Practice", "Ordinary account and quiz controls.", "A practice result. Not a credential."],
   ["Tier 1", "Ranked", "Randomised questions, question pools, session checks and abuse review.", "Ranked performance under stated remote conditions."],
@@ -103,6 +112,119 @@ export default function ProductStory() {
                 <p>{text}</p>
               </article>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="biz" id="businesses">
+        <div className="shell">
+          <div className="sectionIntro">
+            <div>
+              <div className="sectionTag darkTag">For businesses</div>
+              <h2>
+                Sponsor knowledge. <span>Win attention and talent.</span>
+              </h2>
+            </div>
+            <p>
+              Businesses sponsor Quiznaire for two reasons — to be seen by an
+              engaged audience, and to find and recruit the people who can do
+              the work.
+            </p>
+          </div>
+          <div className="bizGrid">
+            {bizReasons.map((r) => (
+              <article key={r.tag}>
+                <span className="bizTag">{r.tag}</span>
+                <h3>{r.title}</h3>
+                <p>{r.text}</p>
+                <ul className="tickList">
+                  {r.points.map((p) => (
+                    <li key={p}>{p}</li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </div>
+          <div className="bizCta">
+            <div>
+              <strong>Start with a pilot.</strong>
+              <span>A fixed-scope sponsored challenge or talent search, with a clear report at the end.</span>
+            </div>
+            <a className="btn btnPrimary" href="https://powerpageedu.com">
+              Become a sponsor <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section className="inst" id="institutes">
+        <div className="shell instLayout">
+          <div>
+            <div className="sectionTag">For institutes</div>
+            <h2>
+              Open your classrooms <span>to bright students.</span>
+            </h2>
+            <p className="instLead">
+              Educational institutes provide their courses free to students
+              who’ve proved their ability on Quiznaire — so talent gets
+              access, and institutes meet it first.
+            </p>
+            <div className="instList">
+              {instPoints.map(([t, d]) => (
+                <div key={t}>
+                  <h3>{t}</h3>
+                  <p>{d}</p>
+                </div>
+              ))}
+            </div>
+            <a className="btn btnPrimary" href="https://powerpageedu.com">
+              Partner with us <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <div className="unlockCard" aria-hidden="true">
+            <small>Course unlocked</small>
+            <strong>Free course access</strong>
+            <p>Awarded for top performance in a relevant subject league.</p>
+            <div className="unlockRow"><span>Partner institute</span><b>Course offer</b></div>
+            <div className="unlockRow"><span>Your result</span><b>Top performer</b></div>
+            <div className="unlockRow"><span>Cost to you</span><b className="free">Free</b></div>
+            <div className="unlockBtn">Claim your place →</div>
+          </div>
+        </div>
+      </section>
+
+      <section className="coach" id="coaching">
+        <div className="shell">
+          <div className="sectionIntro">
+            <div>
+              <div className="sectionTag">For schools &amp; coaching centres</div>
+              <h2>
+                Teach brighter students. <span>Grow with their success.</span>
+              </h2>
+            </div>
+            <p>
+              Education organisations and coaching centres can find
+              meritorious students on Quiznaire, teach them better, and benefit
+              as those students succeed.
+            </p>
+          </div>
+          <div className="benefitGrid">
+            {coachPoints.map(([title, text, icon]) => (
+              <article key={title}>
+                <span className="benefitIcon" aria-hidden="true">{icon}</span>
+                <h3>{title}</h3>
+                <p>{text}</p>
+              </article>
+            ))}
+          </div>
+          <div className="bizCta">
+            <div>
+              <strong>Bring your classroom to Quiznaire.</strong>
+              <span>Start with one subject league or scholarship challenge.</span>
+            </div>
+            <a className="btn btnPrimary" href="https://powerpageedu.com">
+              Register your centre <span aria-hidden="true">→</span>
+            </a>
           </div>
         </div>
       </section>
@@ -184,83 +306,6 @@ export default function ProductStory() {
               <span>Top X% among N eligible participants</span>
               <small>in [league] · [period]</small>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="biz" id="businesses">
-        <div className="shell">
-          <div className="sectionIntro">
-            <div>
-              <div className="sectionTag darkTag">For businesses</div>
-              <h2>
-                Sponsor knowledge. <span>Win attention and talent.</span>
-              </h2>
-            </div>
-            <p>
-              Businesses sponsor Quiznaire for two reasons — to be seen by an
-              engaged audience, and to find and recruit the people who can do
-              the work.
-            </p>
-          </div>
-          <div className="bizGrid">
-            {bizReasons.map((r) => (
-              <article key={r.tag}>
-                <span className="bizTag">{r.tag}</span>
-                <h3>{r.title}</h3>
-                <p>{r.text}</p>
-                <ul className="tickList">
-                  {r.points.map((p) => (
-                    <li key={p}>{p}</li>
-                  ))}
-                </ul>
-              </article>
-            ))}
-          </div>
-          <div className="bizCta">
-            <div>
-              <strong>Start with a pilot.</strong>
-              <span>A fixed-scope sponsored challenge or talent search, with a clear report at the end.</span>
-            </div>
-            <a className="btn btnPrimary" href="https://powerpageedu.com">
-              Become a sponsor <span aria-hidden="true">→</span>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section className="inst" id="institutes">
-        <div className="shell instLayout">
-          <div>
-            <div className="sectionTag">For institutes</div>
-            <h2>
-              Open your classrooms <span>to bright students.</span>
-            </h2>
-            <p className="instLead">
-              Educational institutes provide their courses free to students
-              who’ve proved their ability on Quiznaire — so talent gets
-              access, and institutes meet it first.
-            </p>
-            <div className="instList">
-              {instPoints.map(([t, d]) => (
-                <div key={t}>
-                  <h3>{t}</h3>
-                  <p>{d}</p>
-                </div>
-              ))}
-            </div>
-            <a className="btn btnPrimary" href="https://powerpageedu.com">
-              Partner with us <span aria-hidden="true">→</span>
-            </a>
-          </div>
-          <div className="unlockCard" aria-hidden="true">
-            <small>Course unlocked</small>
-            <strong>Free course access</strong>
-            <p>Awarded for top performance in a relevant subject league.</p>
-            <div className="unlockRow"><span>Partner institute</span><b>Course offer</b></div>
-            <div className="unlockRow"><span>Your result</span><b>Top performer</b></div>
-            <div className="unlockRow"><span>Cost to you</span><b className="free">Free</b></div>
-            <div className="unlockBtn">Claim your place →</div>
           </div>
         </div>
       </section>

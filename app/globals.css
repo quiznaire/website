@@ -174,11 +174,12 @@ h2 span{color:var(--blue);font-weight:500}
 }
 
 
-@media (max-width:800px){.menuButton{display:flex}
+@media (max-width:1080px){.menuButton{display:flex}
 .links{position:absolute;top:calc(100% + 10px);left:0;right:0;flex-direction:column;align-items:stretch;padding:12px;border-radius:28px;background:rgba(2,26,56,.96);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.14);display:none}
 .links.open{display:flex}
 .links a{padding:14px 18px}
-.hero{padding-top:120px}
+}
+@media (max-width:800px){.hero{padding-top:120px}
 .subjects,.how,.about,.faq{padding:80px 0}
 .closingCard{flex-direction:column;align-items:start;padding:40px 28px}
 .legalLayout{grid-template-columns:1fr;gap:30px}
@@ -488,6 +489,10 @@ h2 span{color:var(--blue);font-weight:500}
 .unlockCard{transform:none}}
 
 
+.coach{padding:110px 0;background:#fff}
+.coach .bizCta{border:1.5px solid var(--line)}
+@media (max-width:640px){.coach{padding:72px 0}}
+
 /* ---------- device-size hardening (phones, tablets, foldables, ultrawide) ---------- */
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 img,svg,video{max-width:100%}
@@ -518,12 +523,8 @@ img,svg,video{max-width:100%}
   .closingCard{padding:48px}
   .tierGrid,.principleGrid,.loopGrid,.benefitGrid{gap:16px}
 }
-@media (min-width:801px) and (max-width:1080px){
-  .links a{padding:10px 12px;font-size:.9rem}
-}
-
 /* open mobile menu must fit short/landscape screens */
-@media (max-width:800px){
+@media (max-width:1080px){
   .links{max-height:calc(100dvh - 110px);overflow-y:auto;overscroll-behavior:contain}
 }
 
@@ -577,7 +578,7 @@ img,svg,video{max-width:100%}
 @media (max-height:500px) and (orientation:landscape){
   .hero{padding-top:84px}
   .heroGrid{padding-bottom:48px}
-  .subjects,.how,.about,.faq,.benefits,.biz,.inst,.loopSection,.fair,.principles,.profileSection,.getApp,.globeSection{padding-block:64px}
+  .subjects,.how,.about,.faq,.benefits,.biz,.inst,.coach,.loopSection,.fair,.principles,.profileSection,.getApp,.globeSection{padding-block:64px}
 }
 
 /* touch devices: no sticky hover lifts */

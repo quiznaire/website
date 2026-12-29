@@ -18,7 +18,7 @@ export default function SiteHeader() {
     const closeOutside = (event) => {
       if (!navigation.current?.contains(event.target)) setMenu(false);
     };
-    const desktop = window.matchMedia("(min-width: 801px)");
+    const desktop = window.matchMedia("(min-width: 1081px)");
     const closeOnDesktop = (event) => {
       if (event.matches) setMenu(false);
     };
@@ -67,6 +67,9 @@ export default function SiteHeader() {
           </a>
           <a href="#institutes" onClick={() => setMenu(false)}>
             Institutes
+          </a>
+          <a href="#coaching" onClick={() => setMenu(false)}>
+            Coaching
           </a>
           <a
             className="navPlay"
