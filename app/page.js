@@ -3,7 +3,19 @@ import Brand from "./Brand";
 import SiteHeader from "./SiteHeader";
 import Hero from "./components/Hero";
 import SubjectUniverse from "./components/SubjectUniverse";
-import ProductStory from "./components/ProductStory";
+import AppScreens from "./components/AppScreens";
+import {
+  HowItWorks,
+  Benefits,
+  KnowledgeProfile,
+  FairPlay,
+  Principles,
+  Businesses,
+  Institutes,
+  Coaching,
+  Faq,
+  GetApp,
+} from "./components/ProductStory";
 
 export default function Home() {
   return (
@@ -11,8 +23,23 @@ export default function Home() {
       <SiteHeader />
       <main className="homePage" id="main-content" tabIndex={-1}>
         <Hero />
+        {/* What it is */}
+        <HowItWorks />
         <SubjectUniverse />
-        <ProductStory />
+        {/* For learners */}
+        <Benefits />
+        <AppScreens />
+        <KnowledgeProfile />
+        {/* Why trust it */}
+        <FairPlay />
+        <Principles />
+        {/* For partners */}
+        <Businesses />
+        <Institutes />
+        <Coaching />
+        {/* Answers and next step */}
+        <Faq />
+        <GetApp />
       </main>
       <footer className="footer">
         <div className="shell">

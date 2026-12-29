@@ -16,7 +16,7 @@ export default function Hero() {
       <div className="shell heroGrid">
         <div className="heroCopy">
           <div className="eyebrow">
-            <span className="signalDot" aria-hidden="true" /> The Quiznaire app · Empowering Talent, Rewarding Knowledge
+            <span className="signalDot" aria-hidden="true" /> The Quiznaire app
           </div>
           <h1>
             Prove what
@@ -33,8 +33,8 @@ export default function Hero() {
             <a className="btn btnPrimary" href="#get-app">
               Get the app <span aria-hidden="true">→</span>
             </a>
-            <a className="btn btnGhost" href="#benefits">
-              See the benefits
+            <a className="btn btnGhost" href="#how">
+              See how it works
             </a>
           </div>
           <dl className="heroStats">

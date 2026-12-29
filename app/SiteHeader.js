@@ -56,11 +56,11 @@ export default function SiteHeader() {
           <span />
         </button>
         <div className={`links ${menu ? "open" : ""}`} id="primary-links">
-          <a href="#benefits" onClick={() => setMenu(false)}>
-            Benefits
-          </a>
           <a href="#all-subjects" onClick={() => setMenu(false)}>
             Subjects
+          </a>
+          <a href="#benefits" onClick={() => setMenu(false)}>
+            Benefits
           </a>
           <a href="#businesses" onClick={() => setMenu(false)}>
             Businesses
