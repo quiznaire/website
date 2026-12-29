@@ -37,6 +37,7 @@ export default function LegalShell({ eyebrow, title, intro, lastUpdated = "23 Ju
           <div>
             <Brand />
             <p>A platform by <a href="https://powerpageedu.com">Powerpage Education Private Limited</a>.</p>
+            <p className="companySlogan">Empowering Talent, Rewarding Knowledge</p>
           </div>
           <div>
             <Link href="/privacy">Privacy Policy</Link>

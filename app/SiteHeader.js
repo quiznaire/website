@@ -38,7 +38,11 @@ export default function SiteHeader() {
         className="nav"
         aria-label="Primary navigation"
       >
-        <Brand href="#top" />
+        <Brand
+          href="#top"
+          ariaLabel="Quiznaire home – Empowering Talent, Rewarding Knowledge"
+          slogan="Empowering Talent, Rewarding Knowledge"
+        />
         <button
           ref={trigger}
           className={`menuButton ${menu ? "active" : ""}`}

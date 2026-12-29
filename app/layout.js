@@ -2,7 +2,7 @@ import "./globals.css";
 
 export const metadata = {
   metadataBase: new URL("https://quiznaire.in"),
-  title: "Quiznaire — Where Knowledge Gets Rewarded",
+  title: "Quiznaire — Empowering Talent, Rewarding Knowledge",
   description:
     "Prove what you know — in any subject. Compete free on Quiznaire, win sponsor-funded rewards, unlock free courses from partner institutes and get discovered by employers. For iOS, Android and desktop.",
   creator: "Powerpage Education Private Limited",
@@ -11,7 +11,7 @@ export const metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "Quiznaire — Where Knowledge Gets Rewarded",
+    title: "Quiznaire — Empowering Talent, Rewarding Knowledge",
     description:
       "Prove what you know — in any subject. Compete free on Quiznaire, win sponsor-funded rewards, unlock free courses from partner institutes and get discovered by employers. For iOS, Android and desktop.",
     url: "https://quiznaire.in",
@@ -33,7 +33,7 @@ export default function RootLayout({ children }) {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "Powerpage Education Private Limited",
-    slogan: "Empowering Talent & Rewarding Knowledge",
+    slogan: "Empowering Talent, Rewarding Knowledge",
     url: "https://powerpageedu.com",
     brand: {
       "@type": "Brand",

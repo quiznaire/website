@@ -16,7 +16,7 @@ export default function Hero() {
       <div className="shell heroGrid">
         <div className="heroCopy">
           <div className="eyebrow">
-            <span className="signalDot" aria-hidden="true" /> The Quiznaire app · Where knowledge gets rewarded
+            <span className="signalDot" aria-hidden="true" /> The Quiznaire app · Empowering Talent, Rewarding Knowledge
           </div>
           <h1>
             Prove what
